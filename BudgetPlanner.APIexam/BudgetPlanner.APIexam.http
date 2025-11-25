@@ -1,0 +1,6 @@
+@BudgetPlanner.APIexam_HostAddress = http://localhost:5244
+
+GET {{BudgetPlanner.APIexam_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
